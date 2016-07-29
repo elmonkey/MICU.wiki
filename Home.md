@@ -11,7 +11,7 @@ The contents:
 * Arm Devices
   + BeagleXm       - old, underpowered, no wifi, and expensive
   + Panda Board Es - old, duo-core, wifi, expensive -- no longer supported
-  + Raspberry Pi 3 - new, quad-code, wifi, and cheap --   BEST
+  + Raspberry Pi 3 - new, quad-code, wifi, and cheap -- BEST and the CURRENT ONE in USE
 
 * Libraries and dependencies -- Installation
   + OS     - Ubuntu Mate 16.04
