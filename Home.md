@@ -2,7 +2,7 @@ Welcome to the MICU wiki!
 
 The wiki is intended to help others set up an inexpensive multimodal camera network that can be synchronized in a relaxed or strict manner using TCP/IP communications.
 
-Contents: 
+## Contents: ##
 
 * Arm Devices
   + BeagleXm       - old, underpowered, no wifi, and expensive
